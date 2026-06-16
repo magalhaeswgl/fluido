@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Água Interativa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="waterCanvas"></canvas>
+  
+  <div class="color-panel" id="colorPanel">
+    <div class="panel-header" id="panelHeader">
+      <button class="toggle-btn" id="toggleBtn">−</button>
+    </div>
+    
+    <div class="panel-content">
+      <div class="color-preview" id="colorPreview"></div>
+      
+      <div class="preset-row">
+        <button class="preset-btn active" data-preset="havaian"></button>
+        <button class="preset-btn" data-preset="caribean"></button>
+        <button class="preset-btn" data-preset="mediterranean"></button>
+        <button class="preset-btn" data-preset="pool"></button>
+        <button class="preset-btn" data-preset="deep"></button>
+      </div>
+      
+      <div class="slider-group">
+        <div class="slider-label">
+          <span>R</span>
+          <span class="value-display" id="redValue">90</span>
+        </div>
+        <input type="range" class="slider" id="redSlider" min="0" max="255" value="90">
+      </div>
+      
+      <div class="slider-group">
+        <div class="slider-label">
+          <span>G</span>
+          <span class="value-display" id="greenValue">205</span>
+        </div>
+        <input type="range" class="slider" id="greenSlider" min="0" max="255" value="205">
+      </div>
+      
+      <div class="slider-group">
+        <div class="slider-label">
+          <span>B</span>
+          <span class="value-display" id="blueValue">235</span>
+        </div>
+        <input type="range" class="slider" id="blueSlider" min="0" max="255" value="235">
+      </div>
+    </div>
+    
+    <div class="minimized-preview" id="minimizedPreview"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
